@@ -42,6 +42,15 @@ That's it. You only do this once. Updates install themselves.
 
 **Removing is safe:** taking a photo out of the album, or deleting it from Photos, does **not** delete it from the family archive.
 
+### Photo frames
+
+If Dustin set you up as a contributor to a family photo frame, there's one more album to make:
+
+1. In Photos, choose **File → New Album** and give it the frame's album name exactly. For Evan & Christie's frame that's **Boz Frame - Evan & Christie**.
+2. Add any photo you want on the frame to that album, on your Mac or your iPhone.
+
+The app checks frame albums every 15 minutes (your Mac has to be on). Removing a photo from the album takes it off the frame. Frame copies are small and carry no location, and they don't go into the family archive unless the photo is also in Boz Family Archive Sync.
+
 ---
 
 ## The menu
@@ -109,6 +118,11 @@ Still stuck? Choose **Show Log** and send Dustin a screenshot of the last few li
 ---
 
 ## What's new
+
+### 0.3.0 (2026-12-25)
+- **Photo frames.** If you're a contributor to a family photo frame, the app also watches that frame's album (for Evan & Christie's frame: **Boz Frame - Evan & Christie**). Make the album in Photos once, then add photos to it, from your Mac or your iPhone. They show up on the frame within about 15 minutes. Take a photo out of the album and it leaves the frame.
+- Frame copies are small (1600 pixels) and carry no location or other photo details. The full photo is only archived if it's also in Boz Family Archive Sync.
+- The menu shows each frame's album and how many photos are on it.
 
 ### 0.2.2 (2026-11-11)
 - The app now also uploads the names file from **Names from your Photos**, if you made one, to your own family folder. Nothing changes if you don't use it.
